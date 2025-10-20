@@ -1,32 +1,30 @@
 <header class="topbar">
   <nav class="topbar__inner">
-    <!-- Marca -->
-    <a class="brand" href="/">
-      <span class="brand__dot"></span>
+
+     <button matFab extended class="brand" href="/" type="button" aria-label="Inicio">
+      <mat-icon>home</mat-icon>
       Rythm
-    </a>
+    </button>
 
-    <!-- Buscador -->
     <form class="search" role="search">
-      <button class="icon-btn" type="button" aria-label="Inicio">🏠</button>
-
       <div class="search__field">
-        <span class="search__icon">🔍</span>
+        <mat-icon class="search__icon" aria-hidden="true">search</mat-icon>
         <input
           type="search"
           placeholder="¿Qué quieres reproducir?"
           aria-label="Buscar en Rythm"
         />
-        <kbd class="search__kbd">Ctrl K</kbd>
       </div>
 
-      <button class="icon-btn" type="reset" aria-label="Limpiar">🗑️</button>
     </form>
 
-    <!-- Acciones -->
     <div class="actions">
-      <button class="icon-btn" aria-label="Notificaciones">🔔</button>
-      <button class="icon-btn" aria-label="Colaboraciones">👥</button>
+      <button class="icon-btn" aria-label="Notificaciones">
+        <mat-icon aria-hidden="true">notifications</mat-icon>
+      </button>
+      <button class="icon-btn" aria-label="Colaboraciones">
+        <mat-icon aria-hidden="true">group</mat-icon>
+      </button>
       <img
         class="avatar"
         src="https://i.scdn.co/image/ab67757000003b8254f03de61745bb53ef28fe57"

@@ -1,0 +1,11 @@
+<mat-card class="album-card">
+  <img
+    mat-card-image
+    [src]="image"
+    [alt]="title + ' portada'"
+  />
+  <mat-card-content>
+    <h3 class="album-title">{{ title }}</h3>
+    <p class="album-artists">{{ artists }}</p>
+  </mat-card-content>
+</mat-card>
