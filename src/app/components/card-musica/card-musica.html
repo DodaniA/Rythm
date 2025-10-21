@@ -4,8 +4,17 @@
     [src]="image"
     [alt]="title + ' portada'"
   />
+
   <mat-card-content>
-    <h3 class="album-title">{{ title }}</h3>
-    <p class="album-artists">{{ artists }}</p>
+    <div class="album-info">
+      <div class="album-text">
+        <h3 class="album-title">{{ title }}</h3>
+        <p class="album-artists">{{ artists }}</p>
+      </div>
+
+      <button class="play-btn" aria-label="Reproducir">
+        <mat-icon>play_circle</mat-icon>
+      </button>
+    </div>
   </mat-card-content>
 </mat-card>

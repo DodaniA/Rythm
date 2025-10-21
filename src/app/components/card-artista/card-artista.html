@@ -1,0 +1,16 @@
+<mat-card class="artist-card">
+  <div class="avatar-container">
+    <div class="avatar">
+      <img [src]="image" [alt]="name + ' foto de artista'" />
+    </div>
+
+    <button class="play-btn" aria-label="Reproducir">
+      <mat-icon>play_circle</mat-icon>
+    </button>
+  </div>
+
+  <mat-card-content class="meta">
+    <h3 class="name">{{ name }}</h3>
+    <p class="role">{{ role }}</p>
+  </mat-card-content>
+</mat-card>

@@ -4,13 +4,13 @@
   color: #fff;
   border-radius: 8px;
   overflow: hidden;
-  transition: background 0.3s, transform 0.2s;
   cursor: pointer;
+  transition: background 0.3s, transform 0.2s;
 }
 
 .album-card:hover {
-  background: #1a1a1a;
-  transform: scale(1.03);
+  background: #191414;
+
 }
 
 .album-card img {
@@ -24,10 +24,22 @@
   padding: 10px 8px 12px 8px;
 }
 
+.album-info {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.album-text {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
 .album-title {
   font-size: 1rem;
   font-weight: 600;
-  margin: 0 0 2px 0;
+  margin: 0;
   color: #fff;
 }
 
@@ -35,4 +47,29 @@
   font-size: 0.875rem;
   color: #b3b3b3;
   margin: 0;
+}
+
+/* ---- BOTÓN PLAY ---- */
+.play-btn {
+  background-color: #D71EA8;
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #000;
+  transition: transform 0.15s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.4);
+}
+
+.play-btn:hover {
+  transform: scale(1.1);
+  color: #fff;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.play-btn mat-icon {
+  font-size: 22px;
 }
